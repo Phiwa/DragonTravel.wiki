@@ -1,1 +1,1 @@
-Welcome to the DragonTravel wiki!
+# >>> Link to wiki <<<
