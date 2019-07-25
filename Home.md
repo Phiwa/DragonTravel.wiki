@@ -1,1 +1,1 @@
-# [>>> Link to wiki <<<](http://dragontravel.phiwa.eu)
+# [>>> Link to wiki <<<](https://dragontravel.phiwa.eu)
